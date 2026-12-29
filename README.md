@@ -2,9 +2,15 @@
 
 緊湊的黑暗模式 Windows 螢幕鍵盤，有五排鍵帽與右上角的最小化按鈕，顯示台灣標準注音（大千配置）與英文字母。預設為大尺寸 840 × 293，點按時保留原本程式的焦點，直接模擬實體鍵盤按鍵。
 
+**[下載 Windows 版 ZIP](https://github.com/xup61069/ZhuyinOnScreenKeyboard/releases/latest/download/ZhuyinKeyboard.zip)**　·　[版本紀錄](https://github.com/xup61069/ZhuyinOnScreenKeyboard/releases)
+
+![注音模式，數字列保留選字提示](assets/keyboard-preview.png)
+
+![英文模式，Shift 顯示目前為英文](assets/keyboard-preview.English.png)
+
 ## 開啟
 
-執行 `bin\ZhuyinKeyboard.exe`。Windows 10／11 使用內建的 .NET Framework 4.8，不需要安裝第三方套件。請將旁邊的 `ZhuyinKeyboard.exe.config` 一起保留。
+下載並解壓縮 `ZhuyinKeyboard.zip`，執行資料夾中的 `ZhuyinKeyboard.exe`。自行建置時，程式位於 `bin\`。Windows 10／11 使用內建的 .NET Framework 4.8，不需要安裝第三方套件。請將旁邊的 `ZhuyinKeyboard.exe.config` 一起保留。
 
 啟動後鍵盤先隱藏，只在工作列顯示圖示。點一下圖示顯示鍵盤，再點一下隱藏，原本的輸入焦點和游標位置會保留。隱藏時程式仍在執行；從鍵盤右鍵選單或工作列右鍵選單關閉才會結束。
 
